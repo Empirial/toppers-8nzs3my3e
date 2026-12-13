@@ -105,10 +105,18 @@ export default function Footer() {
           </div>
         </div>
 
-        <div className="mt-12 border-t border-border pt-6">
+        <div className="mt-12 flex flex-col gap-2 border-t border-border pt-6 sm:flex-row sm:items-center sm:justify-between">
           <p className="text-sm text-muted-foreground">
             © 2026 Toppers Biscuits. All rights reserved.
           </p>
+          <a
+            href="https://empirialdesigns.co.za"
+            target="_blank"
+            rel="noopener"
+            className="text-sm text-muted-foreground underline underline-offset-2 transition-colors hover:text-foreground"
+          >
+            Website by Empirial Designs
+          </a>
         </div>
       </div>
     </footer>
